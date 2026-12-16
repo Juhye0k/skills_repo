@@ -5,8 +5,8 @@ description: >-
   Use when the user asks to study, deeply understand, compare, visualize, or quiz
   backend/CS topics (data structures, algorithms, distributed system design,
   database internals, OS, networking, runtime).
-  Do NOT use for writing/debugging production app code, reviewing PRs/resumes,
-  or simple one-line factual lookups.
+  Do NOT use for writing/debugging production app code, writing or reviewing
+  project RFC/ADR design docs, reviewing PRs/resumes, or simple one-line factual lookups.
 ---
 
 # CS Deep Dive (`cs-deep-dive`)

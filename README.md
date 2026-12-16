@@ -8,12 +8,17 @@ AI 코딩 에이전트(Antigravity, Claude Code, Codex 등)에서 재사용하�
 | Skill | 설명 | 경로 |
 | :--- | :--- | :--- |
 | **`cs-deep-dive`** | 백엔드·CS 핵심 개념(자료구조, 시스템 설계, DB 내부, OS/네트워크) 심화 학습 + 면접 꼬리질문 / 인터랙티브 HTML 시각화 / 퀴즈 | [`cs-deep-dive/`](./cs-deep-dive/) |
+| **`design-doc`** | 프로젝트 신규 기능·아키텍처 설계 문서(RFC · ADR) 작성 및 기존 설계서 요약·리뷰 (3단계 12칸 구조, 확장성·유지보수성·가용성·트레이드오프·롤백) | [`design-doc/`](./design-doc/) |
 
 ## Quick Start
 
 ### `npx skills`로 설치
 ```bash
+# CS·백엔드 개념 심화 학습 스킬
 npx skills add Juhye0k/skills_repo --skill cs-deep-dive
+
+# 프로젝트 설계 문서(RFC · ADR) 작성·리뷰 스킬
+npx skills add Juhye0k/skills_repo --skill design-doc
 ```
 
 ### 수동 설치
