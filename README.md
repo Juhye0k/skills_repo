@@ -31,6 +31,4 @@ npx skills add Juhye0k/skills_repo --skill cs-deep-dive
 - **직교적 조합 (Composability)**: 입력 축(`formats/`)과 출력 축(`outputs/`)을 분리해 적은 파일 수로 다양한 학습 형태를 지원합니다.
 - **프루닝 (Pruning)**: 지워도 에이전트 행동이 바뀌지 않는 일반론적 문장은 제거합니다.
 
-## License
 
-[MIT](./LICENSE)
