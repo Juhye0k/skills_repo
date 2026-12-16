@@ -12,4 +12,9 @@ desktop.ini
 
 # Temporary outputs generated while testing skills
 *-visualizer.html
+*-board.html
 *.tmp
+
+# Personal job-prep data (never commit private resumes/samples)
+**/references/experience-bank.md
+**/references/*.pdf
