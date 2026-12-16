@@ -1,7 +1,7 @@
 # Personal Agent Skills (`skills_repo`)
 
 AI 코딩 에이전트(Antigravity, Claude Code, Codex 등)에서 재사용하기 위해 설계한 개인 에이전트 스킬 저장소입니다.
-[`jha0313/skills_repo`](https://github.com/jha0313/skills_repo)의 모듈형 스킬 아키텍처(**Progressive Disclosure + Separation of Concerns**)를 참고해, 토큰 사용량을 최소화하면서도 일관된 고품질 결과물을 얻도록 구성했습니다.
+토큰 사용량을 최소화하면서도 일관된 고품질 결과물을 얻도록 구성했습니다.
 
 ## Skills
 
