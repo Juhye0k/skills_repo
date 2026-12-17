@@ -18,3 +18,7 @@ desktop.ini
 # Personal job-prep data (never commit private resumes/samples)
 **/references/experience-bank.md
 **/references/*.pdf
+
+# Python caches
+__pycache__/
+*.py[cod]
