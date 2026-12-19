@@ -13,6 +13,7 @@ desktop.ini
 # Temporary outputs generated while testing skills
 *-visualizer.html
 *-board.html
+*-walkthrough.html
 *.tmp
 
 # Personal job-prep data (never commit private resumes/samples)
